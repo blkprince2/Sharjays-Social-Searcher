@@ -1,0 +1,7 @@
+{
+  "name": "Sharjays Social Searcher (SSS)",
+  "description": "An ethical social profile search tool with high-fidelity matching, transparency panels, and a sleek black and gold aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
